@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bernard Gowa — Engineer & Builder, Dubai</title>
+  <meta name="description" content="Bernard Gowa: computer science and electrical engineering graduate (MISIS), Dubai-based builder of practical digital products and founder of BenDelivr.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2314171c'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%23fff'%3EBG%3C/text%3E%3C/svg%3E">
+  <meta property="og:title" content="Bernard Gowa — Engineer & Builder">
+  <meta property="og:description" content="Practical digital products, data work, and a delivery company launching in Dubai.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tronic12-dot.github.io/">
+  <meta property="og:image" content="https://tronic12-dot.github.io/images/bernard.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main">
+      <a href="#top" class="brand" aria-label="Back to top">
+        <span class="brand-mark">BG</span>
+        <span class="brand-name">Bernard Gowa</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#credentials">Credentials</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero container">
+      <div class="hero-text reveal">
+        <p class="eyebrow"><span class="dot"></span> Dubai, UAE · Open to opportunities</p>
+        <h1>I build practical things — <span class="accent">from data pipelines to a delivery company.</span></h1>
+        <p class="lead">
+          Electrical engineer turned computer scientist. I work with data, build for the web,
+          and I'm launching <strong>BenDelivr</strong>, a moving and delivery service in Dubai.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">See my work</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <!-- Interactive widget: ties to the thesis on missing sensor data -->
+      <aside class="widget reveal" aria-label="Interactive demo: filling missing sensor data">
+        <div class="widget-head">
+          <span class="mono">sensor_07.csv</span>
+          <span class="badge" id="widget-status">12 values missing</span>
+        </div>
+        <svg id="sensor-chart" viewBox="0 0 320 140" role="img" aria-label="Sensor reading chart with gaps"></svg>
+        <button class="btn btn-small" id="impute-btn" aria-pressed="false">Fill the gaps</button>
+        <p class="widget-note">A tiny version of my M.Sc. thesis: spotting broken sensor readings and estimating the missing ones.</p>
+      </aside>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section container">
+      <div class="section-head reveal">
+        <p class="kicker">01 — About</p>
+        <h2>Engineer by training, builder by habit.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            I'm <strong>Bernard Gowa</strong>. I studied Electrical and Power Engineering, then
+            Computer Science and Engineering, at MISIS University in Moscow. My master's thesis
+            built a framework for validating environmental sensor data and filling in the gaps
+            when sensors fail.
+          </p>
+          <p>
+            Alongside my studies, I spent over three years in customer service at Nexar, which taught me
+            the thing most engineers learn late: products only matter if they solve a real
+            person's problem.
+          </p>
+          <p>
+            Today I'm based in Dubai, building web projects and preparing to launch BenDelivr,
+            with one simple motto: <em>you matter the most.</em>
+          </p>
+        </div>
+        <div class="about-side reveal">
+          <img class="portrait" src="images/bernard.jpg" alt="Portrait of Bernard Gowa" width="640" height="800" loading="lazy">
+          <ul class="facts">
+            <li><span class="fact-num">2</span><span class="fact-label">degrees from MISIS University</span></li>
+            <li><span class="fact-num">3+</span><span class="fact-label">years serving customers at Nexar</span></li>
+            <li><span class="fact-num">2</span><span class="fact-label">languages: English &amp; Russian</span></li>
+            <li><span class="fact-num">1</span><span class="fact-label">company launching in Dubai</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOURNEY ============ -->
+    <section id="journey" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">02 — Journey</p>
+          <h2>Work and education</h2>
+        </div>
+        <ol class="timeline">
+          <li class="reveal">
+            <span class="tl-date">2026 — now</span>
+            <div class="tl-body">
+              <h3>Founder, BenDelivr</h3>
+              <p class="tl-place">Dubai, UAE</p>
+              <p>Setting up a household and office moving service: vehicles, drivers, licensing and the website.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-date">2024 — 2026</span>
+            <div class="tl-body">
+              <h3>M.Sc. Computer Science &amp; Engineering</h3>
+              <p class="tl-place">MISIS University, Moscow</p>
+              <p>Thesis: a validation and data imputation framework for missing sensor data in environmental monitoring, built in Python.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-date">Mar 2023 — Aug 2026</span>
+            <div class="tl-body">
+              <h3>Customer Service Representative</h3>
+              <p class="tl-place">Nexar, Moscow</p>
+              <p>Handled customer requests end to end, solving problems clearly and quickly in English and Russian.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="tl-date">2020 — 2024</span>
+            <div class="tl-body">
+              <h3>B.Sc. Electrical &amp; Power Engineering</h3>
+              <p class="tl-place">MISIS University, Moscow</p>
+              <p>Foundations in power systems, circuits and engineering problem-solving.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section container">
+      <div class="section-head reveal">
+        <p class="kicker">03 — Projects</p>
+        <h2>Things I've built and am building</h2>
+        <p class="small">Code repositories are private. Summaries of each project are on my <a href="https://github.com/tronic12-dot" target="_blank" rel="noopener">GitHub profile</a>.</p>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="filter is-active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="data">Data</button>
+        <button class="filter" data-filter="business">Business</button>
+      </div>
+
+      <div class="projects">
+        <article class="card reveal" data-cat="web">
+          <!-- Shows images/cinema.gif when present; hides itself if the file is missing -->
+          <img class="card-media" src="images/cinema.gif" alt="Demo of the 3D seat-view cinema booking page" loading="lazy" onerror="this.remove()">
+          <div class="card-top">
+            <span class="tag">Web</span>
+            <span class="status status-live">Built</span>
+          </div>
+          <h3>3D Seat-View Cinema Booking</h3>
+          <p>A booking page where you pick your seat and see the screen from that exact spot in 3D before you buy.</p>
+          <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a class="card-link" href="https://github.com/tronic12-dot" target="_blank" rel="noopener">Private repo · details on GitHub →</a>
+        </article>
+
+        <article class="card reveal" data-cat="data">
+          <div class="card-top">
+            <span class="tag">Data</span>
+            <span class="status status-done">Thesis</span>
+          </div>
+          <h3>Missing Sensor Data Framework</h3>
+          <p>Detects invalid readings from environmental sensors and fills the gaps with estimated values, so the data stays usable. Try the demo at the top of this page.</p>
+          <ul class="stack"><li>Python</li><li>Data validation</li><li>Imputation</li></ul>
+          <a class="card-link" href="https://github.com/tronic12-dot" target="_blank" rel="noopener">Private repo · details on GitHub →</a>
+        </article>
+
+        <article class="card reveal" data-cat="business web">
+          <div class="card-top">
+            <span class="tag">Business</span>
+            <span class="status status-soon">Coming soon</span>
+          </div>
+          <h3>BenDelivr</h3>
+          <p>A Dubai moving and delivery company for homes and offices. Book by WhatsApp, email or phone; website first, app later.</p>
+          <ul class="stack"><li>Logistics</li><li>Branding</li><li>Website</li></ul>
+          <span class="card-link muted">Motto: You matter the most</span>
+        </article>
+
+        <article class="card reveal" data-cat="business">
+          <div class="card-top">
+            <span class="tag">Business</span>
+            <span class="status status-soon">In progress</span>
+          </div>
+          <h3>Chisti Clean</h3>
+          <p>A cleaning services brand I'm currently developing, from service design to branding.</p>
+          <ul class="stack"><li>Services</li><li>Branding</li></ul>
+          <span class="card-link muted">Project in hand</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CREDENTIALS & SKILLS ============ -->
+    <section id="credentials" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="kicker">04 — Credentials</p>
+          <h2>Skills and certificates</h2>
+        </div>
+        <div class="cred-grid">
+          <div class="cred-block reveal">
+            <h3>Technical skills</h3>
+            <ul class="chips">
+              <li>SQL</li>
+              <li>Excel</li>
+              <li>HTML</li>
+            </ul>
+            <p class="small">Also used in my projects: Python, CSS, JavaScript.</p>
+          </div>
+          <div class="cred-block reveal">
+            <h3>Spoken languages</h3>
+            <ul class="chips">
+              <li>English</li>
+              <li>Russian</li>
+            </ul>
+          </div>
+          <div class="cred-block reveal">
+            <h3>Certificates</h3>
+            <ul class="cert-list">
+              <li><span class="cert-icon">✓</span><div><strong>HTML</strong><span>W3Schools</span></div></li>
+              <li><span class="cert-icon">✓</span><div><strong>SQL</strong><span>W3Schools</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section container">
+      <div class="contact-card reveal">
+        <p class="kicker">05 — Contact</p>
+        <h2>Let's work together.</h2>
+        <p class="lead">Have a role, a project, or a move to book? Send me an email and I'll get back to you.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:gowabernard@gmail.com?subject=Hello%20Bernard">Email me</a>
+        </div>
+        <ul class="contact-links">
+          <li><a href="mailto:gowabernard@gmail.com">gowabernard@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/bernard-gowa-0b2804276" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/tronic12-dot" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Bernard Gowa · Dubai, UAE</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
