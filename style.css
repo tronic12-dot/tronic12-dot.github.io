@@ -225,7 +225,13 @@ p { margin: 0 0 1em; }
 
 /* Portrait, card media, contact card */
 .about-side { display: grid; gap: 16px; align-content: start; }
-.portrait { width: 100%; max-width: 360px; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius); border: 1px solid var(--line); }
+.avatar {
+  width: 112px; height: 112px; border-radius: 50%; object-fit: cover; object-position: 50% 30%;
+  border: 3px solid #fff; box-shadow: 0 0 0 2px var(--accent), var(--shadow); margin-bottom: 20px;
+}
+.grad { margin: 0; }
+.grad img { width: 100%; max-width: 380px; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 20%; border-radius: var(--radius); border: 1px solid var(--line); }
+.grad figcaption { font-size: .85rem; color: var(--muted); margin-top: 8px; }
 .card-media { width: 100%; border-radius: 10px; margin-bottom: 18px; border: 1px solid var(--line); }
 .contact-card { max-width: 640px; }
 .section-head .small a { color: var(--accent); }
